@@ -44,9 +44,9 @@ If you use this project, please consider giving it a ⭐.
 ### Requirements
 
 - Python 3.10–3.14
-- Django 5.2.19+, 6.0.10+, or 6.1.3+ (within the 5.2, 6.0, and 6.1 series)
+- Django 5.2.20+, 6.0.11+, or 6.1.4+ (within the 5.2, 6.0, and 6.1 series)
 
-These minimum patch versions include the [November 2026 Django security fixes](https://www.djangoproject.com/weblog/2026/nov/03/security-releases/). DjangoSonar also requires sqlparse 0.6.1 or later.
+These minimum patch versions include the [December 2026 Django security fixes](https://www.djangoproject.com/weblog/2026/dec/02/security-releases/). DjangoSonar also requires sqlparse 0.6.1 or later.
 
 1. First you need to install the package:
 
