@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.1] - 2026-12-22
+
+### Security
+- Require patched Django releases (5.2.20+, 6.0.11+, or 6.1.4+) covering the [December 2026 Django security fixes](https://www.djangoproject.com/weblog/2026/dec/02/security-releases/), including CVE-2026-132092 and CVE-2026-124827
+- Update pinned development dependencies, including Django 6.1.4 and docutils 0.23.2 (CVE-2026-144963, CVE-2026-144966), and require setuptools 84.2.1+ for builds
+
 ## [0.6.0] - 2026-11-10
 
 ### Security
